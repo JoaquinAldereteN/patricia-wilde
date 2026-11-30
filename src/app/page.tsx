@@ -42,13 +42,7 @@ export default function HomePage() {
               href="/galeria"
               className="rounded-sm bg-ink px-9 py-4 text-center text-lg text-paper transition-colors hover:bg-earth"
             >
-              Ver obras
-            </Link>
-            <Link
-              href="/series"
-              className="rounded-sm border-2 border-ink px-9 py-4 text-center text-lg text-ink transition-colors hover:border-earth hover:text-earth"
-            >
-              Ver series
+              Ver galería
             </Link>
           </div>
         </div>
