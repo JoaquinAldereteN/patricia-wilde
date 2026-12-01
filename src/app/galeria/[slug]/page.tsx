@@ -2,7 +2,13 @@ import ImagenAmpliable from '@/components/ImagenAmpliable'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
-import { cuadros, getCuadroBySlug } from '@/data/cuadros'
+import {
+  cuadros,
+  getCuadroBySlug,
+  getCuadrosIndependientes,
+  esFiltroIndependientes,
+  FILTROS_INDEPENDIENTES,
+} from '@/data/cuadros'
 import { getSerieBySlug } from '@/data/series'
 
 export function generateStaticParams() {
@@ -38,8 +44,9 @@ export default function CuadroDetallePage({
   const origen = searchParams?.origen
 
   let listaNavegacion = cuadros
-  if (contexto === 'independientes') {
-    listaNavegacion = cuadros.filter((c) => !c.serie)
+  if (esFiltroIndependientes(contexto)) {
+    // 'independientes' (todas), 'paisajes' o 'retratos'
+    listaNavegacion = getCuadrosIndependientes(FILTROS_INDEPENDIENTES[contexto].tipo)
   } else if (contexto) {
     listaNavegacion = cuadros.filter((c) => c.serie === contexto)
   }

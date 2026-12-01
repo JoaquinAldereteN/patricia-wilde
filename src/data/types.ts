@@ -4,6 +4,11 @@ export interface Cuadro {
   titulo: string
   /** slug de la serie a la que pertenece, ver data/series.ts */
   serie: string
+  /**
+   * Solo para obras independientes: ordena la lista de la galería
+   * (primero paisajes, después retratos, después el resto). Vacío = "resto".
+   */
+  tipo?: 'paisaje' | 'retrato'
   anio: number
   tecnica: string
   medidas: string

@@ -608,6 +608,7 @@ export const cuadros: Cuadro[] = [
     slug: 'curioseando',
     titulo: 'Curioseando',
     serie: '',
+    tipo: 'paisaje',
     anio: 2015,
     tecnica: 'Acrílico/Lienzo',
     medidas: '80 x 60 cms',
@@ -664,6 +665,7 @@ export const cuadros: Cuadro[] = [
     slug: 'la-mirada',
     titulo: 'La Mirada',
     serie: '',
+    tipo: 'paisaje',
     anio: 2015,
     tecnica: 'Acrílico/Lienzo',
     medidas: '',
@@ -675,6 +677,7 @@ export const cuadros: Cuadro[] = [
     slug: 'un-lugar-en-purmamarca',
     titulo: 'Un lugar en Purmamarca',
     serie: '',
+    tipo: 'paisaje',
     anio: 2012,
     tecnica: 'Acrílico/Madera',
     medidas: '41 x 36 cms (Enmarcado)',
@@ -687,6 +690,7 @@ export const cuadros: Cuadro[] = [
     slug: 'paseo-del-colorado',
     titulo: 'Paseo del Colorado',
     serie: '',
+    tipo: 'paisaje',
     anio: 2012,
     tecnica: 'Acrílico/Madera',
     medidas: '41 x 36 cms',
@@ -698,6 +702,7 @@ export const cuadros: Cuadro[] = [
     slug: 'paisaje',
     titulo: 'Paisaje',
     serie: '',
+    tipo: 'paisaje',
     anio: 2018,
     tecnica: 'Acrílico/Madera',
     medidas: '30 x 24 cms (con marco)',
@@ -720,6 +725,7 @@ export const cuadros: Cuadro[] = [
     slug: 'la-pastora',
     titulo: 'La Pastora',
     serie: '',
+    tipo: 'paisaje',
     anio: 2004,
     tecnica: 'Acrílico/Madera',
     medidas: '24 x 21 cms (con marco)',
@@ -742,6 +748,7 @@ export const cuadros: Cuadro[] = [
     slug: 'entre-los-surcos',
     titulo: 'Entre los Surcos',
     serie: '',
+    tipo: 'paisaje',
     anio: 2002,
     tecnica: 'Acrílico/Lienzo',
     medidas: '78 x 89 cms (con marco)',
@@ -753,6 +760,7 @@ export const cuadros: Cuadro[] = [
     slug: 'canaveral-ii',
     titulo: 'Cañaveral II',
     serie: '',
+    tipo: 'paisaje',
     anio: 2000,
     tecnica: 'Acrílico/Madera',
     medidas: '114 x 77 cms (enmarcado)',
@@ -764,6 +772,7 @@ export const cuadros: Cuadro[] = [
     slug: 'la-barca',
     titulo: 'La Barca',
     serie: '',
+    tipo: 'paisaje',
     anio: 2003,
     tecnica: 'Óleo/Madera',
     medidas: '131 x 84 cms',
@@ -775,6 +784,7 @@ export const cuadros: Cuadro[] = [
     slug: 'atardecer-en-la-paloma',
     titulo: 'Atardecer en La Paloma',
     serie: '',
+    tipo: 'paisaje',
     anio: 2003,
     tecnica: 'Acrílico/Lienzo',
     medidas: '80 x 60 cms',
@@ -786,6 +796,7 @@ export const cuadros: Cuadro[] = [
     slug: 'contemplacion',
     titulo: 'Contemplación',
     serie: '',
+    tipo: 'paisaje',
     anio: 2002,
     tecnica: 'Acrílico/Lienzo',
     medidas: '80 x 60 cms',
@@ -797,6 +808,7 @@ export const cuadros: Cuadro[] = [
     slug: 'canaveral',
     titulo: 'Cañaveral',
     serie: '',
+    tipo: 'paisaje',
     anio: 2001,
     tecnica: 'Óleo/Madera',
     medidas: '113 x 82 cms (con marco)',
@@ -885,6 +897,7 @@ export const cuadros: Cuadro[] = [
     slug: 'vendedor-de-muna-muna',
     titulo: 'Vendedor de Muña Muña',
     serie: '',
+    tipo: 'retrato',
     anio: 2010,
     tecnica: 'Acrílico/Cartulina',
     medidas: '45 x 60 cms',
@@ -896,6 +909,7 @@ export const cuadros: Cuadro[] = [
     slug: 'mujer-de-cafayate',
     titulo: 'Mujer de Cafayate',
     serie: '',
+    tipo: 'retrato',
     anio: 1988,
     tecnica: 'Óleo/Madera',
     medidas: '',
@@ -918,6 +932,7 @@ export const cuadros: Cuadro[] = [
     slug: 'franz-liszt',
     titulo: 'Franz Liszt',
     serie: '',
+    tipo: 'retrato',
     anio: 2016,
     tecnica: 'Óleo/Lienzo',
     medidas: '40.5 x 52 cms',
@@ -929,6 +944,7 @@ export const cuadros: Cuadro[] = [
     slug: 'ludwig-van-beethoven',
     titulo: 'Ludwig Van Beethoven',
     serie: '',
+    tipo: 'retrato',
     anio: 2016,
     tecnica: 'Óleo/Lienzo',
     medidas: '40.5 x 52 cms',
@@ -940,6 +956,7 @@ export const cuadros: Cuadro[] = [
     slug: 'frederic-chopin',
     titulo: 'Fréderic Chopin',
     serie: '',
+    tipo: 'retrato',
     anio: 2016,
     tecnica: 'Óleo/Lienzo',
     medidas: '40.5 x 52 cms',
@@ -951,6 +968,7 @@ export const cuadros: Cuadro[] = [
     slug: 'retrato-i',
     titulo: 'Retrato I',
     serie: '',
+    tipo: 'retrato',
     anio: 2012,
     tecnica: 'Pastel/Cartulina',
     medidas: '57.5 x 68.5 cms',
@@ -962,6 +980,7 @@ export const cuadros: Cuadro[] = [
     slug: 'retrato-ii',
     titulo: 'Retrato II',
     serie: '',
+    tipo: 'retrato',
     anio: 2012,
     tecnica: 'Pastel/Cartulina',
     medidas: '43 x 46 cms',
@@ -973,6 +992,7 @@ export const cuadros: Cuadro[] = [
     slug: 'retrato-iii',
     titulo: 'Retrato III',
     serie: '',
+    tipo: 'retrato',
     anio: 2015,
     tecnica: 'Acrílico/Lienzo',
     medidas: '42.5 x 60 cms',
@@ -1127,6 +1147,7 @@ export const cuadros: Cuadro[] = [
     slug: 'llegada-a-cafayate',
     titulo: 'Llegada a Cafayate',
     serie: '',
+    tipo: 'paisaje',
     anio: 1992,
     tecnica: 'Lápiz Carbón/Cartulina',
     medidas: '46.5 x 43 cms (con marco)',
@@ -1214,6 +1235,35 @@ export function getCuadrosDestacados(): Cuadro[] {
   return cuadros.filter((c) => c.destacado)
 }
 
-export function getCuadrosIndependientes(): Cuadro[] {
-  return cuadros.filter((c) => !c.serie)
+const ORDEN_TIPO = { paisaje: 0, retrato: 1 } as const
+
+/**
+ * Obras que no pertenecen a ninguna serie, en el orden en que se muestran:
+ * primero paisajes, después retratos, después el resto.
+ * Dentro de cada grupo se respeta el orden de este archivo.
+ * Con `tipo`, devuelve solo los paisajes, solo los retratos, o 'resto'
+ * (las que no son ni paisaje ni retrato).
+ */
+export function getCuadrosIndependientes(tipo?: Cuadro['tipo'] | 'resto'): Cuadro[] {
+  return cuadros
+    .filter((c) => !c.serie)
+    .filter((c) => !tipo || (tipo === 'resto' ? !c.tipo : c.tipo === tipo))
+    .sort((a, b) => (a.tipo ? ORDEN_TIPO[a.tipo] : 2) - (b.tipo ? ORDEN_TIPO[b.tipo] : 2))
+}
+
+/**
+ * Filtros de la lista de obras independientes. La clave es el valor de
+ * ?filtro= en /galeria y de ?contexto= en el detalle de cada obra.
+ */
+export const FILTROS_INDEPENDIENTES = {
+  independientes: { etiqueta: 'Todas', tipo: undefined },
+  paisajes: { etiqueta: 'Paisajes', tipo: 'paisaje' },
+  retratos: { etiqueta: 'Retratos', tipo: 'retrato' },
+  mas: { etiqueta: 'Más', tipo: 'resto' },
+} as const
+
+export type FiltroIndependientes = keyof typeof FILTROS_INDEPENDIENTES
+
+export function esFiltroIndependientes(valor?: string): valor is FiltroIndependientes {
+  return !!valor && valor in FILTROS_INDEPENDIENTES
 }
